@@ -1,4 +1,4 @@
-#!/usr/bin/env node
+l#!/usr/bin/env node
 
 /*!
  * Script to run html-validate for HTML validation.
